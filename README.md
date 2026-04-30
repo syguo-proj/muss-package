@@ -15,6 +15,7 @@ For full details of the model and algorithm, see the vignette:
 ```devtools::install_github("ShuyuG/MUSS-package")``` 
 
 ```r
+# Example
 library(MUSS)
 
 # fit model
